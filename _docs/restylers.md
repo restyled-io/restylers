@@ -4,14 +4,14 @@
 | -------- | ----------- | ------- | ------------------- |
 | [astyle](#astyle) | C, C++, C#, Java*, Objective-C | `v3.6.2` | Yes |
 | [autopep8](#autopep8) | Python | `v2.3.2` | Yes |
-| [black](#black) | Python | `v26.10.1` | Yes |
+| [black](#black) | Python | `v26.12.0` | Yes |
 | [brittany](#brittany) | Haskell | `v0.14.0.2` | No |
 | [cabal-fmt](#cabal-fmt) | Haskell | `v0.1.12` | No |
 | [cabal-gild](#cabal-gild) | Haskell | `v1.8.4.1` | No |
 | [clang-format](#clang-format) | C, C++, Java, JavaScript, Objective-C, Protobuf, C# | `v18.1.8` | Yes |
 | [clazy](#clazy) | C++ | `v1.17` | Yes |
 | [cmake-format](#cmake-format) | CMake | `0.6.13-1` | Yes |
-| [dart-format](#dart-format) | Dart | `v3.1.13` | Yes |
+| [dart-format](#dart-format) | Dart | `v3.1.14` | Yes |
 | [dfmt](#dfmt) | D | `v0.14.2` | Yes |
 | [dhall-format](#dhall-format) | Dhall | `1.42.2` | Yes |
 | [dotnet-format](#dotnet-format) | C#, VB.NET | `v5.1.250801` | No |
@@ -30,22 +30,22 @@
 | [luaformatter](#luaformatter) | Lua | `v1.3.6` | Yes |
 | [nixfmt](#nixfmt) | Nix | `v0.6.0` | Yes |
 | [nixpkgs-fmt](#nixpkgs-fmt) | Nix | `v1.3.0` | No |
-| [npm-groovy-lint](#npm-groovy-lint) | Groovy | `v19.0.0` | Yes |
+| [npm-groovy-lint](#npm-groovy-lint) | Groovy | `v19.0.2` | Yes |
 | [ocamlformat](#ocamlformat) | OCaml | `v0.26.2` | Yes |
 | [ormolu](#ormolu) | Haskell | `v0.5.3.0` | No |
 | [perltidy](#perltidy) | Perl | `v20250912.01` | Yes |
 | [pg_format](#pg_format) | PSQL | `v5.11` | Yes |
-| [php-cs-fixer](#php-cs-fixer) | PHP | `v3.95.27` | Yes |
-| [prettier](#prettier) | JavaScript | `v3.9.10-6` | Yes |
-| [prettier-json](#prettier-json) | JSON | `v3.9.10-6` | Yes |
-| [prettier-markdown](#prettier-markdown) | Markdown | `v3.9.10-6` | Yes |
+| [php-cs-fixer](#php-cs-fixer) | PHP | `v3.95.33` | Yes |
+| [prettier](#prettier) | JavaScript | `v3.10.2-6` | Yes |
+| [prettier-json](#prettier-json) | JSON | `v3.10.2-6` | Yes |
+| [prettier-markdown](#prettier-markdown) | Markdown | `v3.10.2-6` | Yes |
 | [prettier-ruby](#prettier-ruby) | Ruby | `v3.2.2-1` | No |
-| [prettier-yaml](#prettier-yaml) | Yaml | `v3.9.10-6` | Yes |
+| [prettier-yaml](#prettier-yaml) | Yaml | `v3.10.2-6` | Yes |
 | [purty](#purty) | PureScript | `v7.0.0` | Yes |
 | [pyment](#pyment) | Python | `v0.3.3` | Yes |
 | [refmt](#refmt) | Reason | `v3.3.3` | Yes |
 | [reorder-python-imports](#reorder-python-imports) | Python | `v3.19.0` | Yes |
-| [rubocop](#rubocop) | Ruby | `v1.92.2` | No |
+| [rubocop](#rubocop) | Ruby | `v1.93.0` | No |
 | [ruff](#ruff) | Python | `v0.14.0` | No |
 | [rustfmt](#rustfmt) | Rust | `v1.8.0-stable` | Yes |
 | [scalafmt](#scalafmt) | Scala | `v3.7.10` | No |
@@ -56,8 +56,8 @@
 | [standardrb](#standardrb) | Ruby | `v1.57.0` | Yes |
 | [stylish-haskell](#stylish-haskell) | Haskell | `v0.14.3.0` | Yes |
 | [taplo](#taplo) | TOML | `0.9.3` | Yes |
-| [terraform](#terraform) | Terraform | `v1.17.1` | Yes |
-| [verible](#verible) | System Verilog | `v0.0-4298-g085eef05` | Yes |
+| [terraform](#terraform) | Terraform | `v1.17.3` | Yes |
+| [verible](#verible) | System Verilog | `v0.0-4306-g230db676` | Yes |
 | [whitespace](#whitespace) | * | `v0.2.0.5` | Yes |
 | [yapf](#yapf) | Python | `v0.43.0-1` | Yes |
 
@@ -284,7 +284,7 @@ restylers:
     arguments: []
     command:
     - black
-    image: public.ecr.aws/restyled-io/restyler-black:v26.10.1
+    image: public.ecr.aws/restyled-io/restyler-black:v26.12.0
     include:
     - '**/*.py'
     interpreters:
@@ -1021,7 +1021,7 @@ restylers:
     command:
     - dart
     - format
-    image: public.ecr.aws/restyled-io/restyler-dart-format:v3.1.13
+    image: public.ecr.aws/restyled-io/restyler-dart-format:v3.1.14
     include:
     - '**/*.dart'
     interpreters: []
@@ -2512,7 +2512,7 @@ restylers:
     command:
     - npm-groovy-lint
     - --fix
-    image: public.ecr.aws/restyled-io/restyler-npm-groovy-lint:v19.0.0
+    image: public.ecr.aws/restyled-io/restyler-npm-groovy-lint:v19.0.2
     include:
     - '**/*.groovy'
     interpreters: []
@@ -3126,7 +3126,7 @@ restylers:
     - php-cs-fixer
     - fix
     - --no-interaction
-    image: public.ecr.aws/restyled-io/restyler-php-cs-fixer:v3.95.27
+    image: public.ecr.aws/restyled-io/restyler-php-cs-fixer:v3.95.33
     include:
     - '**/*.php'
     interpreters: []
@@ -3183,7 +3183,7 @@ restylers:
     command:
     - prettier
     - --write
-    image: public.ecr.aws/restyled-io/restyler-prettier:v3.9.10-6
+    image: public.ecr.aws/restyled-io/restyler-prettier:v3.10.2-6
     include:
     - '**/*.js'
     - '**/*.jsx'
@@ -3332,7 +3332,7 @@ restylers:
     command:
     - prettier
     - --write
-    image: public.ecr.aws/restyled-io/restyler-prettier:v3.9.10-6
+    image: public.ecr.aws/restyled-io/restyler-prettier:v3.10.2-6
     include:
     - '**/*.json'
     interpreters: []
@@ -3392,7 +3392,7 @@ restylers:
     command:
     - prettier
     - --write
-    image: public.ecr.aws/restyled-io/restyler-prettier:v3.9.10-6
+    image: public.ecr.aws/restyled-io/restyler-prettier:v3.10.2-6
     include:
     - '**/*.md'
     - '**/*.markdown'
@@ -3540,7 +3540,7 @@ restylers:
     command:
     - prettier
     - --write
-    image: public.ecr.aws/restyled-io/restyler-prettier:v3.9.10-6
+    image: public.ecr.aws/restyled-io/restyler-prettier:v3.10.2-6
     include:
     - '**/*.yml'
     - '**/*.yaml'
@@ -3965,7 +3965,7 @@ restylers:
     - --auto-correct
     - --fail-level
     - fatal
-    image: public.ecr.aws/restyled-io/restyler-rubocop:v1.92.2
+    image: public.ecr.aws/restyled-io/restyler-rubocop:v1.93.0
     include:
     - '**/*.rb'
     interpreters:
@@ -5418,7 +5418,7 @@ restylers:
     command:
     - terraform
     - fmt
-    image: public.ecr.aws/restyled-io/restyler-terraform:v1.17.1
+    image: public.ecr.aws/restyled-io/restyler-terraform:v1.17.3
     include:
     - '**/*.tf'
     interpreters: []
@@ -5500,7 +5500,7 @@ restylers:
     command:
     - verible-verilog-format
     - --inplace
-    image: public.ecr.aws/restyled-io/restyler-verible:v0.0-4298-g085eef05
+    image: public.ecr.aws/restyled-io/restyler-verible:v0.0-4306-g230db676
     include:
     - '**/*.sv'
     interpreters: []
