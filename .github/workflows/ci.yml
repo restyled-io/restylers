@@ -34,6 +34,7 @@ jobs:
         uses: freckle/stack-action@v5
         with:
           working-directory: _tools
+          cache-prefix: v1
       - uses: actions/upload-artifact@v7
         with:
           name: tools
