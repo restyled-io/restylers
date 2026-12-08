@@ -2,7 +2,7 @@
 enabled: false
 name: rubocop
 version_cmd: |
-  cd /app &&  bundle info rubocop | sed '/.*rubocop (\(.*\))$/!d; s//v\1/'
+  cd /app &&  bundle info rubocop | sed '/^  \* .*rubocop (\(.*\))$/!d; s//v\1/'
 command:
   - rubocop
   - "--auto-correct"
