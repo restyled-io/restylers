@@ -51,7 +51,7 @@
 | [scalafmt](#scalafmt) | Scala | `v3.7.10` | No |
 | [shellcheck](#shellcheck) | POSIX sh, Bash | `v0.12.0` | Yes |
 | [shellharden](#shellharden) | POSIX sh, Bash | `v4.3.2` | Yes |
-| [shfmt](#shfmt) | POSIX sh, Bash | `v3.14.1` | Yes |
+| [shfmt](#shfmt) | POSIX sh, Bash | `v3.15.0` | Yes |
 | [sqlformat](#sqlformat) | SQL, PSQL | `0.6.1` | No |
 | [standardrb](#standardrb) | Ruby | `v1.57.0` | Yes |
 | [stylish-haskell](#stylish-haskell) | Haskell | `v0.14.3.0` | Yes |
@@ -4576,7 +4576,7 @@ restylers:
     command:
     - shfmt
     - -w
-    image: public.ecr.aws/restyled-io/restyler-shfmt:v3.14.1
+    image: public.ecr.aws/restyled-io/restyler-shfmt:v3.15.0
     include:
     - '**/*.sh'
     - '**/*.bash'
