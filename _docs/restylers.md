@@ -49,7 +49,7 @@
 | [ruff](#ruff) | Python | `v0.14.0` | No |
 | [rustfmt](#rustfmt) | Rust | `v1.8.0-stable` | Yes |
 | [scalafmt](#scalafmt) | Scala | `v3.7.10` | No |
-| [shellcheck](#shellcheck) | POSIX sh, Bash | `v0.11.0` | Yes |
+| [shellcheck](#shellcheck) | POSIX sh, Bash | `v0.12.0` | Yes |
 | [shellharden](#shellharden) | POSIX sh, Bash | `v4.3.2` | Yes |
 | [shfmt](#shfmt) | POSIX sh, Bash | `v3.14.1` | Yes |
 | [sqlformat](#sqlformat) | SQL, PSQL | `0.6.1` | No |
@@ -4398,7 +4398,7 @@ restylers:
     arguments: []
     command:
     - shellcheck-fix
-    image: public.ecr.aws/restyled-io/restyler-shellcheck:v0.11.0
+    image: public.ecr.aws/restyled-io/restyler-shellcheck:v0.12.0
     include:
     - '**/*.sh'
     - '**/*.bash'
