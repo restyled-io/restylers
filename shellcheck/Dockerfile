@@ -14,7 +14,7 @@ RUN \
 ENV LANG=en_US.UTF-8
 
 # renovate: datasource=github-releases depName=shellcheck packageName=koalaman/shellcheck
-ENV SHELLCHECK_VERSION=0.11.0
+ENV SHELLCHECK_VERSION=0.12.0
 ENV SHELLCHECK_ARCHIVE=https://github.com/koalaman/shellcheck/releases/download/v${SHELLCHECK_VERSION}/shellcheck-v${SHELLCHECK_VERSION}.linux.x86_64.tar.xz
 RUN \
   curl -L "$SHELLCHECK_ARCHIVE" | tar xJf - && \
