@@ -13,7 +13,7 @@ RUN \
   rm -rf /var/lib/apt/lists/*
 
 # renovate: datasource=github-releases depName=verible packageName=chipsalliance/verible versioning=loose
-ENV VERIBLE_VERSION=v0.0-4306-g230db676
+ENV VERIBLE_VERSION=v0.0-4318-g18044dc8
 
 RUN \
   curl --silent --fail --show-error --location \
