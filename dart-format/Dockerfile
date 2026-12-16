@@ -1,4 +1,4 @@
-FROM dart:3.14.3
+FROM dart:3.14.4
 LABEL maintainer="Pat Brisbin <pbrisbin@gmail.com>"
 RUN mkdir -p /code
 WORKDIR /code
