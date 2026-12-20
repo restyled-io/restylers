@@ -1,5 +1,5 @@
 resolver: nightly-2025-11-17
 extra-deps:
-  - hlint-3.10
+  - hlint-3.11
   - apply-refact-0.15.0.0
 packages: []
